@@ -1,0 +1,8 @@
+2026-04-03 12:33:12,338 [INFO] Job started
+2026-04-03 12:33:12,340 [INFO] Config loaded — version=v1, seed=42, window=5
+2026-04-03 12:33:12,388 [INFO] Dataset loaded — 10000 rows
+2026-04-03 12:33:12,388 [INFO] Computing rolling mean with window=5
+2026-04-03 12:33:12,391 [INFO] Generating binary signal (close > rolling_mean = 1, else 0)
+2026-04-03 12:33:12,397 [INFO] rows_processed=9996, signal_rate=0.4991
+2026-04-03 12:33:12,398 [INFO] Metrics written to metrics.json
+2026-04-03 12:33:12,399 [INFO] Job completed successfully — latency=59ms
